@@ -50,7 +50,7 @@ This project is an interactive Power BI dashboard built for e-commerce sales and
 
 ## 📷 Dashboard Preview
 
-(Add your dashboard screenshots here)
+[dashboard.pdf](https://github.com/user-attachments/files/28274130/dashboard.pdf)
 
 ---
 
